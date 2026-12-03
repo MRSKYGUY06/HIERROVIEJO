@@ -1519,6 +1519,46 @@ export const products: Product[] = [
     availability: "Disponible",
     price: null,
   },
+  {
+    id: "84",
+    slug: "prensa-hidraulica-art-84",
+    name: "Prensa Hidráulica — Art. 84",
+    condition: "usada",
+    category: "otros-equipos",
+    subcategory: "Prensa",
+    brand: "Consultar",
+    articleNumber: 84,
+    description:
+      "Prensa hidráulica industrial. Consultar disponibilidad y condiciones.",
+    specifications: [
+      { label: "Familia", value: "Otros Equipos" },
+      { label: "Subfamilia", value: "Prensa hidráulica" },
+    ],
+    images: ["/images/inventario/art-84-1.jpg", "/images/inventario/art-84-2.jpg"],
+    featured: true,
+    availability: "Disponible",
+    price: null,
+  },
+  {
+    id: "85",
+    slug: "lijadora-industrial-art-85",
+    name: "Lijadora Industrial — Art. 85",
+    condition: "usada",
+    category: "otros-equipos",
+    subcategory: "Lijadora",
+    brand: "Consultar",
+    articleNumber: 85,
+    description:
+      "Lijadora industrial. Consultar disponibilidad y condiciones.",
+    specifications: [
+      { label: "Familia", value: "Otros Equipos" },
+      { label: "Subfamilia", value: "Lijadora industrial" },
+    ],
+    images: ["/images/inventario/art-85-1.jpg", "/images/inventario/art-85-2.jpg"],
+    featured: true,
+    availability: "Disponible",
+    price: null,
+  },
 ];
 
 // ---------------------------------------------------------------------------
